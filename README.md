@@ -1,4 +1,4 @@
-# WZMeta.gg
+# WZMeta
 
 Weapon analytics for Call of Duty — time-to-kill charts, meta tier lists, and per-weapon
 breakdowns for **Black Ops 7** and **Warzone**.

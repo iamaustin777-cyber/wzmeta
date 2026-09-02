@@ -33,7 +33,7 @@ export async function generateMetadata({
   const weapon = getWeapon(game as Game, slug);
   if (!weapon) return {};
   return {
-    title: `${weapon.name} TTK & Stats — WZMeta.gg`,
+    title: `${weapon.name} TTK & Stats — WZMeta`,
     description: `${weapon.name} ${game === "bo7" ? "Black Ops 7" : "Warzone"} TTK, damage profile, and meta tier. ${weapon.suggestedUse}`,
   };
 }

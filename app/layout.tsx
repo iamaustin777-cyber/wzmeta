@@ -10,7 +10,7 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "WZMeta.gg — Call of Duty Weapon Analytics",
+  title: "WZMeta — Call of Duty Weapon Analytics",
   description:
     "TTK charts, meta tier lists, and per-weapon stat breakdowns for Black Ops 7 and Warzone. Season 3 2026.",
 };
@@ -32,7 +32,7 @@ export default function RootLayout({
             color: "var(--text-muted)",
           }}
         >
-          WZMeta.gg · Season 3 2026 · Data manually verified against patch
+          WZMeta · Season 3 2026 · Data manually verified against patch
           notes. Not affiliated with Activision.
         </footer>
       </body>

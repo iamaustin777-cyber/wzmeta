@@ -1,14 +1,14 @@
 import meta from "@/data/meta.json";
 
 export const metadata = {
-  title: "About — WZMeta.gg",
-  description: "How TTK is calculated and where WZMeta.gg weapon data comes from.",
+  title: "About — WZMeta",
+  description: "How TTK is calculated and where WZMeta weapon data comes from.",
 };
 
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
-      <h1 className="text-3xl font-black mb-2">About WZMeta.gg</h1>
+      <h1 className="text-3xl font-black mb-2">About WZMeta</h1>
       <p className="mb-8" style={{ color: "var(--text-muted)" }}>
         Current data: {meta.season} · {meta.patch} · Updated {meta.lastUpdated}
       </p>

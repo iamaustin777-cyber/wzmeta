@@ -1,0 +1,459 @@
+[
+  {
+    "id": "voyak-kt-3",
+    "name": "Voyak KT-3",
+    "class": "AR",
+    "fireRate": 659,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 40, "multiplier": 1.0 },
+      { "maxRange": 60, "multiplier": 0.93 },
+      { "maxRange": 999, "multiplier": 0.83 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.3,
+    "adsTime": 230,
+    "moveSpeed": 5.2,
+    "metaNotes": "S-tier BO7 AR. 273ms 4-shot TTK with best damage retention of any AR past 60m. 890 m/s bullet velocity leads the class. Benchmark AR for Season 3.",
+    "suggestedUse": "Primary AR for all BO7 scenarios. Strongest from medium range out."
+  },
+  {
+    "id": "peacekeeper-mk1",
+    "name": "Peacekeeper Mk1",
+    "class": "AR",
+    "fireRate": 870,
+    "baseDamage": { "head": 45, "chest": 30, "limb": 24 },
+    "damageRanges": [
+      { "maxRange": 35, "multiplier": 1.0 },
+      { "maxRange": 50, "multiplier": 0.87 },
+      { "maxRange": 999, "multiplier": 0.80 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 1.7,
+    "adsTime": 230,
+    "moveSpeed": 5.2,
+    "metaNotes": "276ms 5-shot TTK at 870 RPM. 1.7s reload is best in class. S3 mid-range damage buff makes it consistent at all distances.",
+    "suggestedUse": "Fast, aggressive AR play. Best with constant reloading discipline."
+  },
+  {
+    "id": "m15-mod-0",
+    "name": "M15 Mod 0",
+    "class": "AR",
+    "fireRate": 769,
+    "baseDamage": { "head": 51, "chest": 34, "limb": 27 },
+    "damageRanges": [
+      { "maxRange": 45, "multiplier": 1.0 },
+      { "maxRange": 60, "multiplier": 0.88 },
+      { "maxRange": 999, "multiplier": 0.735 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.5,
+    "adsTime": 235,
+    "moveSpeed": 5.1,
+    "metaNotes": "312ms 5-shot TTK with easy recoil. Reliable at 0–45m. Falls off to 25 damage past 60m. The beginner-friendly meta AR at 769 RPM.",
+    "suggestedUse": "Safe AR pick for most BO7 engagements. Forgiving recoil pattern."
+  },
+  {
+    "id": "ds20-mirage",
+    "name": "DS20 Mirage",
+    "class": "AR",
+    "fireRate": 606,
+    "baseDamage": { "head": 63, "chest": 42, "limb": 33 },
+    "damageRanges": [
+      { "maxRange": 36, "multiplier": 1.0 },
+      { "maxRange": 60, "multiplier": 0.86 },
+      { "maxRange": 999, "multiplier": 0.72 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.3,
+    "adsTime": 230,
+    "moveSpeed": 5.2,
+    "metaNotes": "297ms 4-shot TTK at close range. Fast 230ms ADS with max damage range extended to 36m. Falls off harder than Voyak past 55m — pair with a CQB SMG to cover long range.",
+    "suggestedUse": "Active push AR. Optimal at 15–40m. Avoid open 60m+ engagements."
+  },
+  {
+    "id": "egrt-17",
+    "name": "EGRT-17",
+    "class": "AR",
+    "fireRate": 740,
+    "baseDamage": { "head": 42, "chest": 28, "limb": 22 },
+    "damageRanges": [
+      { "maxRange": 28, "multiplier": 1.0 },
+      { "maxRange": 48, "multiplier": 0.87 },
+      { "maxRange": 999, "multiplier": 0.74 }
+    ],
+    "magazineSize": 35,
+    "reloadTime": 2.6,
+    "adsTime": 245,
+    "moveSpeed": 5.1,
+    "metaNotes": "35-round magazine is the standout feature, but 5-shot 324ms TTK puts it behind M15 Mod 0 and DS20 Mirage in kill speed. Niche value in extended squad fights.",
+    "suggestedUse": "Squad fights and objective play where the 35-round mag shines."
+  },
+  {
+    "id": "mk35-isr",
+    "name": "MK35 ISR",
+    "class": "AR",
+    "fireRate": 750,
+    "baseDamage": { "head": 51, "chest": 34, "limb": 27 },
+    "damageRanges": [
+      { "maxRange": 35, "multiplier": 1.0 },
+      { "maxRange": 60, "multiplier": 0.88 },
+      { "maxRange": 999, "multiplier": 0.824 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.5,
+    "adsTime": 235,
+    "moveSpeed": 5.2,
+    "metaNotes": "320ms 5-shot TTK at 750 RPM with 910 m/s bullet velocity. Competitive damage retention to 60m with 28 minimum damage. Consistent S3 meta AR.",
+    "suggestedUse": "Primary AR for all BO7 scenarios. Strong close through mid-range."
+  },
+  {
+    "id": "mxr-17",
+    "name": "MXR-17",
+    "class": "AR",
+    "fireRate": 500,
+    "baseDamage": { "head": 75, "chest": 50, "limb": 40 },
+    "damageRanges": [
+      { "maxRange": 40, "multiplier": 1.0 },
+      { "maxRange": 70, "multiplier": 0.92 },
+      { "maxRange": 999, "multiplier": 0.82 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.3,
+    "adsTime": 235,
+    "moveSpeed": 5.1,
+    "metaNotes": "Semi-auto AR — 3-shot kill in BO7 for 240ms TTK at 500 RPM. Demands deliberate trigger discipline. Excellent at 20–65m but punishing when shots are missed.",
+    "suggestedUse": "Medium-range control at 20–50m. Pair with an SMG for CQB coverage."
+  },
+  {
+    "id": "ak-27",
+    "name": "AK-27",
+    "class": "AR",
+    "fireRate": 690,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 30, "multiplier": 1.0 },
+      { "maxRange": 65, "multiplier": 0.87 },
+      { "maxRange": 999, "multiplier": 0.79 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.5,
+    "adsTime": 240,
+    "moveSpeed": 5.1,
+    "metaNotes": "Reliable 4-shot 261ms TTK AR. Outclassed by Voyak and MK35 ISR at range, but forgiving recoil and 920 m/s bullet velocity keep it in the top-20 meta.",
+    "suggestedUse": "Versatile AR for players who want a balanced, controllable option."
+  },
+  {
+    "id": "x9-maverick",
+    "name": "X9 Maverick",
+    "class": "AR",
+    "fireRate": 479,
+    "baseDamage": { "head": 78, "chest": 52, "limb": 41 },
+    "damageRanges": [
+      { "maxRange": 45, "multiplier": 1.0 },
+      { "maxRange": 75, "multiplier": 0.94 },
+      { "maxRange": 999, "multiplier": 0.86 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 3.8,
+    "adsTime": 235,
+    "moveSpeed": 5.0,
+    "metaNotes": "Precision AR with best bullet velocity in class at 930 m/s. 3-shot 250ms TTK is competitive but the 3.8s reload — longest in the AR class — is a severe liability.",
+    "suggestedUse": "Long-range precise engagements. Always pre-reload before contact."
+  },
+  {
+    "id": "sturmwolf-45",
+    "name": "Sturmwolf 45",
+    "class": "SMG",
+    "fireRate": 645,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 15, "multiplier": 1.0 },
+      { "maxRange": 26, "multiplier": 0.82 },
+      { "maxRange": 999, "multiplier": 0.65 }
+    ],
+    "magazineSize": 32,
+    "reloadTime": 2.2,
+    "adsTime": 190,
+    "moveSpeed": 5.7,
+    "metaNotes": "279ms 4-shot TTK at 645 RPM with Conversion Kit. Best CQB SMG in BO7 when CK is equipped. CK is mandatory — standard stats are lackluster.",
+    "suggestedUse": "Aggressive CQB at 0–26m. Conversion Kit required."
+  },
+  {
+    "id": "ryden-45k",
+    "name": "Ryden 45K",
+    "class": "SMG",
+    "fireRate": 923,
+    "baseDamage": { "head": 52, "chest": 35, "limb": 28 },
+    "damageRanges": [
+      { "maxRange": 12, "multiplier": 1.0 },
+      { "maxRange": 22, "multiplier": 0.857 },
+      { "maxRange": 999, "multiplier": 0.65 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 1.9,
+    "adsTime": 170,
+    "moveSpeed": 5.8,
+    "metaNotes": "260ms 5-shot TTK at 923 RPM (chest 35 after S3 buff from 33). Dominant inside 12m. Hard falloff past 22m demands a long-range primary. Still the fastest non-CK SMG at close range.",
+    "suggestedUse": "Indoor close-range only. Always pair with a long-range primary."
+  },
+  {
+    "id": "dravec-45",
+    "name": "Dravec 45",
+    "class": "SMG",
+    "fireRate": 638,
+    "baseDamage": { "head": 70, "chest": 47, "limb": 37 },
+    "damageRanges": [
+      { "maxRange": 15, "multiplier": 1.0 },
+      { "maxRange": 28, "multiplier": 0.851 },
+      { "maxRange": 999, "multiplier": 0.724 }
+    ],
+    "magazineSize": 36,
+    "reloadTime": 2.0,
+    "adsTime": 170,
+    "moveSpeed": 5.7,
+    "metaNotes": "282ms 4-shot TTK at 638 RPM (chest 47). Slightly slower than Ryden 45K but better horizontal recoil and extends to 15–28m with more consistent damage.",
+    "suggestedUse": "Close-range secondary that extends slightly further than Ryden 45K."
+  },
+  {
+    "id": "rk-9",
+    "name": "RK-9",
+    "class": "SMG",
+    "fireRate": 570,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 15, "multiplier": 1.0 },
+      { "maxRange": 28, "multiplier": 0.85 },
+      { "maxRange": 999, "multiplier": 0.70 }
+    ],
+    "magazineSize": 32,
+    "reloadTime": 2.0,
+    "adsTime": 175,
+    "moveSpeed": 5.7,
+    "metaNotes": "315ms 4-shot TTK but best effective range in the SMG class. 570 RPM with higher damage-per-bullet extends viability to 15–28m where Ryden and Dravec lose significant damage.",
+    "suggestedUse": "Hybrid CQB/mid-range SMG. Best when you need range from an SMG."
+  },
+  {
+    "id": "carbon-57",
+    "name": "Carbon 57",
+    "class": "SMG",
+    "fireRate": 857,
+    "baseDamage": { "head": 51, "chest": 34, "limb": 27 },
+    "damageRanges": [
+      { "maxRange": 14, "multiplier": 1.0 },
+      { "maxRange": 24, "multiplier": 0.88 },
+      { "maxRange": 999, "multiplier": 0.647 }
+    ],
+    "magazineSize": 40,
+    "reloadTime": 2.6,
+    "adsTime": 175,
+    "moveSpeed": 5.7,
+    "metaNotes": "280ms 5-shot TTK at 857 RPM. Fastest ADS of the competitive SMGs at 175ms. 40-round mag gives sustained-fire advantage in team fights. Best all-around CQB without Conversion Kit dependency.",
+    "suggestedUse": "CQB primary or secondary. Best for building clears without CK requirements."
+  },
+  {
+    "id": "razor-9mm",
+    "name": "Razor 9mm",
+    "class": "SMG",
+    "fireRate": 1000,
+    "baseDamage": { "head": 37, "chest": 25, "limb": 20 },
+    "damageRanges": [
+      { "maxRange": 10, "multiplier": 1.0 },
+      { "maxRange": 18, "multiplier": 0.80 },
+      { "maxRange": 999, "multiplier": 0.62 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.2,
+    "adsTime": 165,
+    "moveSpeed": 5.8,
+    "metaNotes": "1000 RPM with 25 chest damage — 6-shot 300ms TTK. Fast 165ms ADS. High fire rate doesn't compensate for the extra shots required versus top-tier SMGs.",
+    "suggestedUse": "Aggressive spray-and-pray at 0–10m. Lacks range."
+  },
+  {
+    "id": "kogot-7",
+    "name": "Kogot-7",
+    "class": "SMG",
+    "fireRate": 968,
+    "baseDamage": { "head": 37, "chest": 25, "limb": 20 },
+    "damageRanges": [
+      { "maxRange": 12, "multiplier": 1.0 },
+      { "maxRange": 20, "multiplier": 0.82 },
+      { "maxRange": 999, "multiplier": 0.64 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.3,
+    "adsTime": 160,
+    "moveSpeed": 5.8,
+    "metaNotes": "968 RPM with fastest ADS in class at 160ms. 6-shot 310ms TTK in BO7. Favored for reactive snap-aim engagements at 0–12m where ADS speed matters most.",
+    "suggestedUse": "Reactive CQB at 0–12m. Best for fast snap-aim playstyle."
+  },
+  {
+    "id": "vst",
+    "name": "VST",
+    "class": "SMG",
+    "fireRate": 1091,
+    "baseDamage": { "head": 37, "chest": 25, "limb": 20 },
+    "damageRanges": [
+      { "maxRange": 14, "multiplier": 1.0 },
+      { "maxRange": 999, "multiplier": 0.80 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.2,
+    "adsTime": 155,
+    "moveSpeed": 5.8,
+    "metaNotes": "Highest RPM SMG in BO7 at 1091. 25 chest damage — 6-shot 275ms TTK. Fastest ADS in BO7 at 155ms. High ammo consumption drains 30-round mag rapidly.",
+    "suggestedUse": "Spray-and-pray close encounters. Reload discipline critical."
+  },
+  {
+    "id": "rev-46",
+    "name": "REV-46",
+    "class": "SMG",
+    "fireRate": 1154,
+    "baseDamage": { "head": 37, "chest": 25, "limb": 20 },
+    "damageRanges": [
+      { "maxRange": 12, "multiplier": 1.0 },
+      { "maxRange": 20, "multiplier": 0.84 },
+      { "maxRange": 999, "multiplier": 0.72 }
+    ],
+    "magazineSize": 35,
+    "reloadTime": 2.2,
+    "adsTime": 175,
+    "moveSpeed": 5.7,
+    "metaNotes": "Fastest fire rate in BO7 at 1154 RPM. 6-shot 260ms TTK — 25 chest damage at close range. 35-round mag is the standout advantage for multi-target scenarios.",
+    "suggestedUse": "Indoor multi-target fights. 35-round mag handles squad engagements."
+  },
+  {
+    "id": "mk-78",
+    "name": "MK.78",
+    "class": "LMG",
+    "fireRate": 652,
+    "baseDamage": { "head": 78, "chest": 52, "limb": 41 },
+    "damageRanges": [
+      { "maxRange": 45, "multiplier": 1.0 },
+      { "maxRange": 75, "multiplier": 0.92 },
+      { "maxRange": 999, "multiplier": 0.84 }
+    ],
+    "magazineSize": 75,
+    "reloadTime": 4.5,
+    "adsTime": 270,
+    "moveSpeed": 4.5,
+    "metaNotes": "184ms 3-shot TTK at 652 RPM — faster than most SMGs from an LMG with 75 rounds. Dominant at range with excellent damage retention to 75m. Slow 270ms ADS is the only real cost.",
+    "suggestedUse": "Power positions, objective holds, and long sight-line control."
+  },
+  {
+    "id": "sokol-545",
+    "name": "Sokol 545",
+    "class": "LMG",
+    "fireRate": 392,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 45, "multiplier": 1.0 },
+      { "maxRange": 75, "multiplier": 0.93 },
+      { "maxRange": 999, "multiplier": 0.85 }
+    ],
+    "magazineSize": 102,
+    "reloadTime": 5.0,
+    "adsTime": 285,
+    "moveSpeed": 4.7,
+    "metaNotes": "Nerfed from 582 to 392 RPM on Jan 22 2026, dropping from A to B tier. Now 459ms 4-shot TTK. 102-round mag is its primary merit for sustained suppression. Better mobility than MK.78.",
+    "suggestedUse": "Sustained suppression and objective holding. Not competitive in direct kill-speed fights."
+  },
+  {
+    "id": "hawker-hx",
+    "name": "Hawker HX",
+    "class": "Sniper",
+    "fireRate": 48,
+    "baseDamage": { "head": 336, "chest": 168, "limb": 126 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 7,
+    "reloadTime": 3.8,
+    "adsTime": 230,
+    "moveSpeed": 4.8,
+    "metaNotes": "OHK at any range in BO7 (168 chest > 150 HP). Fastest ADS of the sniper class at 230ms. Zero damage falloff. S3 benchmark sniper.",
+    "suggestedUse": "OHK at any range. Best for aggressive quickscopes or long-range overwatch."
+  },
+  {
+    "id": "shadow-sk",
+    "name": "Shadow SK",
+    "class": "Sniper",
+    "fireRate": 100,
+    "baseDamage": { "head": 304, "chest": 152, "limb": 114 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 10,
+    "reloadTime": 2.5,
+    "adsTime": 500,
+    "moveSpeed": 4.9,
+    "metaNotes": "OHK in BO7 (152 chest > 150 HP). 100 RPM allows faster follow-up than bolt-actions. 500ms ADS demands pre-ADS positioning. 10-round mag provides more flexibility than traditional bolt-actions.",
+    "suggestedUse": "OHK sniping with fast follow-up. Pre-ADS required for reactive kills."
+  },
+  {
+    "id": "strider-300",
+    "name": "Strider 300",
+    "class": "Sniper",
+    "fireRate": 56,
+    "baseDamage": { "head": 308, "chest": 205, "limb": 164 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 8,
+    "reloadTime": 2.9,
+    "adsTime": 220,
+    "moveSpeed": 4.8,
+    "metaNotes": "OHK bolt-action with best-in-class bullet velocity at 990 m/s. 220ms ADS is fastest among bolt-actions. The go-to sniper when Hawker HX is occupied or for aggressive quickscope play.",
+    "suggestedUse": "OHK bolt-action mid-to-long range. Aggressive sniper alternative to Hawker HX."
+  },
+  {
+    "id": "vs-recon",
+    "name": "VS Recon",
+    "class": "Sniper",
+    "fireRate": 43,
+    "baseDamage": { "head": 315, "chest": 210, "limb": 168 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 6,
+    "reloadTime": 3.1,
+    "adsTime": 260,
+    "moveSpeed": 4.9,
+    "metaNotes": "Slowest OHK bolt-action (43 RPM) with weakest bullet velocity in class at 745 m/s. 260ms ADS and 6-round mag limit versatility. Niche pick for static overwatch positions.",
+    "suggestedUse": "Stationary overwatch only. Not recommended for mobile play."
+  },
+  {
+    "id": "xr-3-ion",
+    "name": "XR-3 Ion",
+    "class": "Sniper",
+    "fireRate": 136,
+    "baseDamage": { "head": 135, "chest": 90, "limb": 68 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 12,
+    "reloadTime": 2.9,
+    "adsTime": 250,
+    "moveSpeed": 5.0,
+    "metaNotes": "Semi-auto sniper — 2-shot kill in BO7 with 441ms follow-up time at 136 RPM. Does not OHK (90 chest < 150 HP). 12-round mag enables multi-target engagement chains impossible for bolt-actions.",
+    "suggestedUse": "Multi-target engagements. Line up shots from pre-aimed positions."
+  },
+  {
+    "id": "swordfish-a1",
+    "name": "Swordfish A1",
+    "class": "Marksman",
+    "fireRate": 380,
+    "baseDamage": { "head": 117, "chest": 78, "limb": 62 },
+    "damageRanges": [
+      { "maxRange": 42, "multiplier": 1.0 },
+      { "maxRange": 75, "multiplier": 0.93 },
+      { "maxRange": 999, "multiplier": 0.86 }
+    ],
+    "magazineSize": 36,
+    "reloadTime": 2.6,
+    "adsTime": 270,
+    "moveSpeed": 5.0,
+    "metaNotes": "158ms 2-shot TTK — fastest close-range kill of any weapon in BO7. 78 chest damage enables the 2-shot at 380 RPM. Stays competitive out to 55m. Best weapon for snapping on targets at any range.",
+    "suggestedUse": "All-range dominant pick. Strongest at 0–55m. Pair with SMG for extreme CQB."
+  }
+]

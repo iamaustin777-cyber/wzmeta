@@ -1,0 +1,459 @@
+[
+  {
+    "id": "voyak-kt-3",
+    "name": "Voyak KT-3",
+    "class": "AR",
+    "fireRate": 659,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 40, "multiplier": 1.0 },
+      { "maxRange": 60, "multiplier": 0.93 },
+      { "maxRange": 999, "multiplier": 0.83 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.3,
+    "adsTime": 230,
+    "moveSpeed": 5.2,
+    "metaNotes": "S-tier WZ AR. 637ms 8-shot TTK at close range with best damage retention past 60m. 890 m/s bullet velocity is critical for landing shots at Warzone distances. Consistently meta.",
+    "suggestedUse": "Primary AR for all Warzone scenarios. Strongest on long sight lines."
+  },
+  {
+    "id": "peacekeeper-mk1",
+    "name": "Peacekeeper Mk1",
+    "class": "AR",
+    "fireRate": 870,
+    "baseDamage": { "head": 45, "chest": 30, "limb": 24 },
+    "damageRanges": [
+      { "maxRange": 35, "multiplier": 1.0 },
+      { "maxRange": 50, "multiplier": 0.87 },
+      { "maxRange": 999, "multiplier": 0.80 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 1.7,
+    "adsTime": 230,
+    "moveSpeed": 5.2,
+    "metaNotes": "621ms 10-shot TTK at close range at 870 RPM. 1.7s reload is the fastest in the AR class — huge asset in Warzone squad fights. S3 mid-range damage buff makes it competitive out to 60m.",
+    "suggestedUse": "Fast, aggressive AR play. Best with a fast-reloading setup."
+  },
+  {
+    "id": "m15-mod-0",
+    "name": "M15 Mod 0",
+    "class": "AR",
+    "fireRate": 769,
+    "baseDamage": { "head": 51, "chest": 34, "limb": 27 },
+    "damageRanges": [
+      { "maxRange": 45, "multiplier": 1.0 },
+      { "maxRange": 60, "multiplier": 0.88 },
+      { "maxRange": 999, "multiplier": 0.735 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.5,
+    "adsTime": 235,
+    "moveSpeed": 5.1,
+    "metaNotes": "624ms 9-shot TTK at close range. Consistent performance with easy recoil at 0–45m. Good choice for players learning Warzone AR mechanics.",
+    "suggestedUse": "Safe AR pick for most Warzone engagements. Forgiving recoil."
+  },
+  {
+    "id": "ds20-mirage",
+    "name": "DS20 Mirage",
+    "class": "AR",
+    "fireRate": 606,
+    "baseDamage": { "head": 63, "chest": 42, "limb": 33 },
+    "damageRanges": [
+      { "maxRange": 36, "multiplier": 1.0 },
+      { "maxRange": 60, "multiplier": 0.86 },
+      { "maxRange": 999, "multiplier": 0.72 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.3,
+    "adsTime": 230,
+    "moveSpeed": 5.2,
+    "metaNotes": "693ms 8-shot TTK at close range. Good push AR for compact WZ zones at 15–36m. Falls off harder than Voyak KT-3 past 55m. Best paired with an SMG to cover close range.",
+    "suggestedUse": "Active push AR. Best at 15–40m. Avoid open 60m+ engagements."
+  },
+  {
+    "id": "egrt-17",
+    "name": "EGRT-17",
+    "class": "AR",
+    "fireRate": 740,
+    "baseDamage": { "head": 42, "chest": 28, "limb": 22 },
+    "damageRanges": [
+      { "maxRange": 28, "multiplier": 1.0 },
+      { "maxRange": 48, "multiplier": 0.87 },
+      { "maxRange": 999, "multiplier": 0.74 }
+    ],
+    "magazineSize": 35,
+    "reloadTime": 2.6,
+    "adsTime": 245,
+    "moveSpeed": 5.1,
+    "metaNotes": "35-round mag is an asset in WZ squad fights but the slower TTK limits its competitive ceiling. Use if you frequently need extra ammo in extended engagements.",
+    "suggestedUse": "Squad fights and objective scenarios. Niche pick."
+  },
+  {
+    "id": "mk35-isr",
+    "name": "MK35 ISR",
+    "class": "AR",
+    "fireRate": 750,
+    "baseDamage": { "head": 51, "chest": 34, "limb": 27 },
+    "damageRanges": [
+      { "maxRange": 35, "multiplier": 1.0 },
+      { "maxRange": 60, "multiplier": 0.88 },
+      { "maxRange": 999, "multiplier": 0.824 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.5,
+    "adsTime": 235,
+    "moveSpeed": 5.2,
+    "metaNotes": "640ms 9-shot TTK at close range. Top-meta S3 WZ AR with 910 m/s bullet velocity. Strong damage retention out to 60m. Consistent performer alongside Voyak KT-3 in Warzone.",
+    "suggestedUse": "Primary AR for all Warzone scenarios. Strong close through mid-range."
+  },
+  {
+    "id": "mxr-17",
+    "name": "MXR-17",
+    "class": "AR",
+    "fireRate": 500,
+    "baseDamage": { "head": 75, "chest": 50, "limb": 40 },
+    "damageRanges": [
+      { "maxRange": 40, "multiplier": 1.0 },
+      { "maxRange": 70, "multiplier": 0.92 },
+      { "maxRange": 999, "multiplier": 0.82 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.3,
+    "adsTime": 235,
+    "moveSpeed": 5.1,
+    "metaNotes": "Semi-auto AR with high damage per bullet. 6-shot 600ms TTK in WZ. Strong at 20–70m in open terrain. 500 RPM is manageable on Warzone's larger maps where targets are at distance.",
+    "suggestedUse": "Medium-to-long range precision play. Pair with SMG for building clears."
+  },
+  {
+    "id": "ak-27",
+    "name": "AK-27",
+    "class": "AR",
+    "fireRate": 690,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 30, "multiplier": 1.0 },
+      { "maxRange": 65, "multiplier": 0.87 },
+      { "maxRange": 999, "multiplier": 0.79 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.5,
+    "adsTime": 240,
+    "moveSpeed": 5.1,
+    "metaNotes": "609ms 8-shot TTK at close range. Balanced AR with forgiving recoil and 920 m/s bullet velocity. Falls off faster than Voyak and MK35 ISR past 55m, limiting its WZ viability in open terrain.",
+    "suggestedUse": "Versatile AR for most Warzone scenarios. Mid-range focus."
+  },
+  {
+    "id": "x9-maverick",
+    "name": "X9 Maverick",
+    "class": "AR",
+    "fireRate": 479,
+    "baseDamage": { "head": 78, "chest": 52, "limb": 41 },
+    "damageRanges": [
+      { "maxRange": 45, "multiplier": 1.0 },
+      { "maxRange": 75, "multiplier": 0.94 },
+      { "maxRange": 999, "multiplier": 0.86 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 3.8,
+    "adsTime": 235,
+    "moveSpeed": 5.0,
+    "metaNotes": "Precision AR with best bullet velocity (930 m/s) and 6-shot 625ms TTK in WZ. Best damage retention of the low-RPM ARs. 3.8s reload is a severe liability in Warzone team fights.",
+    "suggestedUse": "Long-range precise engagements. Always pre-reload before contact."
+  },
+  {
+    "id": "sturmwolf-45",
+    "name": "Sturmwolf 45",
+    "class": "SMG",
+    "fireRate": 645,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 15, "multiplier": 1.0 },
+      { "maxRange": 26, "multiplier": 0.82 },
+      { "maxRange": 999, "multiplier": 0.65 }
+    ],
+    "magazineSize": 32,
+    "reloadTime": 2.2,
+    "adsTime": 190,
+    "moveSpeed": 5.7,
+    "metaNotes": "CK gives competitive TTK in WZ building fights. 651ms 8-shot close-range TTK. Solid indoor aggressive weapon when fully kitted with Conversion Kit.",
+    "suggestedUse": "Building clears and indoor aggressive plays. CK required."
+  },
+  {
+    "id": "ryden-45k",
+    "name": "Ryden 45K",
+    "class": "SMG",
+    "fireRate": 923,
+    "baseDamage": { "head": 52, "chest": 35, "limb": 28 },
+    "damageRanges": [
+      { "maxRange": 12, "multiplier": 1.0 },
+      { "maxRange": 22, "multiplier": 0.857 },
+      { "maxRange": 999, "multiplier": 0.65 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 1.9,
+    "adsTime": 170,
+    "moveSpeed": 5.8,
+    "metaNotes": "520ms 9-shot TTK at close range — fastest of any SMG in WZ. Essential for building clears. Extremely hard drop-off past 22m means it needs an AR backup for open-ground engagements.",
+    "suggestedUse": "Indoor close-range only. Always pair with a long-range primary."
+  },
+  {
+    "id": "dravec-45",
+    "name": "Dravec 45",
+    "class": "SMG",
+    "fireRate": 638,
+    "baseDamage": { "head": 70, "chest": 47, "limb": 37 },
+    "damageRanges": [
+      { "maxRange": 15, "multiplier": 1.0 },
+      { "maxRange": 28, "multiplier": 0.851 },
+      { "maxRange": 999, "multiplier": 0.724 }
+    ],
+    "magazineSize": 36,
+    "reloadTime": 2.0,
+    "adsTime": 170,
+    "moveSpeed": 5.7,
+    "metaNotes": "564ms 7-shot TTK at close range (chest 47). Better horizontal recoil than Ryden 45K with extended effective range out to 28m. Excellent WZ secondary.",
+    "suggestedUse": "Close-range secondary with more range than Ryden 45K."
+  },
+  {
+    "id": "rk-9",
+    "name": "RK-9",
+    "class": "SMG",
+    "fireRate": 570,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 15, "multiplier": 1.0 },
+      { "maxRange": 28, "multiplier": 0.85 },
+      { "maxRange": 999, "multiplier": 0.70 }
+    ],
+    "magazineSize": 32,
+    "reloadTime": 2.0,
+    "adsTime": 175,
+    "moveSpeed": 5.7,
+    "metaNotes": "735ms 8-shot TTK at close range with best effective range of any SMG. The hybrid close/mid-range option in WZ for players who want one weapon to cover multiple engagements.",
+    "suggestedUse": "Hybrid close/mid SMG. Solo-queue safe pick."
+  },
+  {
+    "id": "carbon-57",
+    "name": "Carbon 57",
+    "class": "SMG",
+    "fireRate": 857,
+    "baseDamage": { "head": 51, "chest": 34, "limb": 27 },
+    "damageRanges": [
+      { "maxRange": 14, "multiplier": 1.0 },
+      { "maxRange": 24, "multiplier": 0.88 },
+      { "maxRange": 999, "multiplier": 0.647 }
+    ],
+    "magazineSize": 40,
+    "reloadTime": 2.6,
+    "adsTime": 175,
+    "moveSpeed": 5.7,
+    "metaNotes": "560ms 9-shot TTK at close range at 857 RPM. 40-round mag is a significant asset in WZ team fights. Fastest ADS among competitive SMGs. Best CQB option without Conversion Kit.",
+    "suggestedUse": "Building clears and indoor aggressive plays. No CK dependency."
+  },
+  {
+    "id": "razor-9mm",
+    "name": "Razor 9mm",
+    "class": "SMG",
+    "fireRate": 1000,
+    "baseDamage": { "head": 37, "chest": 25, "limb": 20 },
+    "damageRanges": [
+      { "maxRange": 10, "multiplier": 1.0 },
+      { "maxRange": 18, "multiplier": 0.80 },
+      { "maxRange": 999, "multiplier": 0.62 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.2,
+    "adsTime": 165,
+    "moveSpeed": 5.8,
+    "metaNotes": "660ms 12-shot TTK at close range in WZ. High RPM doesn't overcome the low damage-per-bullet against plated enemies. Works only in very close building fights.",
+    "suggestedUse": "Extreme close-range building clears only. Limited WZ value."
+  },
+  {
+    "id": "kogot-7",
+    "name": "Kogot-7",
+    "class": "SMG",
+    "fireRate": 968,
+    "baseDamage": { "head": 37, "chest": 25, "limb": 20 },
+    "damageRanges": [
+      { "maxRange": 12, "multiplier": 1.0 },
+      { "maxRange": 20, "multiplier": 0.82 },
+      { "maxRange": 999, "multiplier": 0.64 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.3,
+    "adsTime": 160,
+    "moveSpeed": 5.8,
+    "metaNotes": "682ms 12-shot TTK in WZ. Fastest ADS of any WZ weapon at 160ms. Better than Razor 9mm due to slightly better range retention. Niche pick for extreme CQB specialists.",
+    "suggestedUse": "Extreme close-range. Best for fast ADS snap kills in buildings."
+  },
+  {
+    "id": "vst",
+    "name": "VST",
+    "class": "SMG",
+    "fireRate": 1091,
+    "baseDamage": { "head": 37, "chest": 25, "limb": 20 },
+    "damageRanges": [
+      { "maxRange": 14, "multiplier": 1.0 },
+      { "maxRange": 999, "multiplier": 0.80 }
+    ],
+    "magazineSize": 30,
+    "reloadTime": 2.2,
+    "adsTime": 155,
+    "moveSpeed": 5.8,
+    "metaNotes": "605ms 12-shot TTK in WZ — still many shots against plated opponents. High RPM and low damage-per-bullet creates an unfavorable tradeoff. Niche in extreme CQB scenarios only.",
+    "suggestedUse": "Avoid in WZ. Only viable in extreme close-range situations with pre-damaged opponents."
+  },
+  {
+    "id": "rev-46",
+    "name": "REV-46",
+    "class": "SMG",
+    "fireRate": 1154,
+    "baseDamage": { "head": 37, "chest": 25, "limb": 20 },
+    "damageRanges": [
+      { "maxRange": 12, "multiplier": 1.0 },
+      { "maxRange": 20, "multiplier": 0.84 },
+      { "maxRange": 999, "multiplier": 0.72 }
+    ],
+    "magazineSize": 35,
+    "reloadTime": 2.2,
+    "adsTime": 175,
+    "moveSpeed": 5.7,
+    "metaNotes": "572ms 12-shot TTK in WZ. 35-round mag helps in multi-target situations. Marginally better than VST in WZ due to mag size and slightly faster fire rate.",
+    "suggestedUse": "Extreme close-range building fights only. 35-round mag helps in multi-target scenarios."
+  },
+  {
+    "id": "mk-78",
+    "name": "MK.78",
+    "class": "LMG",
+    "fireRate": 652,
+    "baseDamage": { "head": 78, "chest": 52, "limb": 41 },
+    "damageRanges": [
+      { "maxRange": 45, "multiplier": 1.0 },
+      { "maxRange": 75, "multiplier": 0.92 },
+      { "maxRange": 999, "multiplier": 0.84 }
+    ],
+    "magazineSize": 75,
+    "reloadTime": 4.5,
+    "adsTime": 270,
+    "moveSpeed": 4.5,
+    "metaNotes": "460ms 6-shot TTK at close range — matches top SMGs in WZ kill speed while demolishing at range with 75 rounds. Minimal drop-off to 75m. Dominant from cover. S-tier WZ power weapon.",
+    "suggestedUse": "Power positions, resupply vehicles, and long sight-line control."
+  },
+  {
+    "id": "sokol-545",
+    "name": "Sokol 545",
+    "class": "LMG",
+    "fireRate": 392,
+    "baseDamage": { "head": 57, "chest": 38, "limb": 30 },
+    "damageRanges": [
+      { "maxRange": 45, "multiplier": 1.0 },
+      { "maxRange": 75, "multiplier": 0.93 },
+      { "maxRange": 999, "multiplier": 0.85 }
+    ],
+    "magazineSize": 102,
+    "reloadTime": 5.0,
+    "adsTime": 285,
+    "moveSpeed": 4.7,
+    "metaNotes": "Nerfed to 392 RPM on Jan 22 2026 — 1071ms 8-shot close-range TTK is now very slow in WZ. 102-round mag enables sustained suppression but the kill speed isn't competitive.",
+    "suggestedUse": "Suppression and zone control only. Not viable in direct kill-speed fights post-nerf."
+  },
+  {
+    "id": "hawker-hx",
+    "name": "Hawker HX",
+    "class": "Sniper",
+    "fireRate": 48,
+    "baseDamage": { "head": 336, "chest": 168, "limb": 126 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 7,
+    "reloadTime": 3.8,
+    "adsTime": 230,
+    "moveSpeed": 4.8,
+    "metaNotes": "Does NOT OHK a full-plate WZ opponent (168 chest < 300 HP). Headshot OHK is possible (336 head > 300 HP). Two chest shots needed — 1250ms between bolts at 48 RPM. Pair with armor-cracking strategy for best results.",
+    "suggestedUse": "100m+ sniping. Target headshots for OHK or pre-damaged opponents."
+  },
+  {
+    "id": "shadow-sk",
+    "name": "Shadow SK",
+    "class": "Sniper",
+    "fireRate": 100,
+    "baseDamage": { "head": 304, "chest": 152, "limb": 114 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 10,
+    "reloadTime": 2.5,
+    "adsTime": 500,
+    "moveSpeed": 4.9,
+    "metaNotes": "Headshot OHK in WZ (304 head > 300 HP). Chest 2-shot takes only 600ms at 100 RPM — fastest follow-up of any sniper. 500ms ADS demands pre-ADS. Better WZ cycle speed than all bolt-actions.",
+    "suggestedUse": "Aggressive WZ sniping via headshot OHK or fast 600ms chest 2-shot. Pre-ADS required."
+  },
+  {
+    "id": "strider-300",
+    "name": "Strider 300",
+    "class": "Sniper",
+    "fireRate": 56,
+    "baseDamage": { "head": 308, "chest": 205, "limb": 164 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 8,
+    "reloadTime": 2.9,
+    "adsTime": 220,
+    "moveSpeed": 4.8,
+    "metaNotes": "Headshot OHK in WZ (308 head > 300 HP). Chest 2-shot takes 1071ms at 56 RPM. Best bullet velocity in sniper class at 990 m/s — critical for long-range leading on WZ maps. Preferred for extreme-range engagements.",
+    "suggestedUse": "Extreme range (100m+) headshot OHK. Target armor-cracked enemies for chest 2-shot."
+  },
+  {
+    "id": "vs-recon",
+    "name": "VS Recon",
+    "class": "Sniper",
+    "fireRate": 43,
+    "baseDamage": { "head": 315, "chest": 210, "limb": 168 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 6,
+    "reloadTime": 3.1,
+    "adsTime": 260,
+    "moveSpeed": 4.9,
+    "metaNotes": "Headshot OHK in WZ (315 head > 300 HP). Chest 2-shot takes 1395ms — slowest follow-up of any sniper. Weakest bullet velocity in class at 745 m/s. Overshadowed by Strider 300 in every meaningful metric.",
+    "suggestedUse": "Stationary overwatch at 100m+. Not recommended over Strider 300."
+  },
+  {
+    "id": "xr-3-ion",
+    "name": "XR-3 Ion",
+    "class": "Sniper",
+    "fireRate": 136,
+    "baseDamage": { "head": 135, "chest": 90, "limb": 68 },
+    "damageRanges": [
+      { "maxRange": 999, "multiplier": 1.0 }
+    ],
+    "magazineSize": 12,
+    "reloadTime": 2.9,
+    "adsTime": 250,
+    "moveSpeed": 5.0,
+    "metaNotes": "4-shot 1324ms TTK in WZ — poor against full-plate opponents. 90 damage does not headshot OHK (135 head < 300 HP). Niche pick for chipping plates off opponents before a finisher, not a primary damage tool in WZ.",
+    "suggestedUse": "Plate-cracking support only in WZ. Not a viable primary sniper."
+  },
+  {
+    "id": "swordfish-a1",
+    "name": "Swordfish A1",
+    "class": "Marksman",
+    "fireRate": 380,
+    "baseDamage": { "head": 117, "chest": 78, "limb": 62 },
+    "damageRanges": [
+      { "maxRange": 42, "multiplier": 1.0 },
+      { "maxRange": 75, "multiplier": 0.93 },
+      { "maxRange": 999, "multiplier": 0.86 }
+    ],
+    "magazineSize": 36,
+    "reloadTime": 2.6,
+    "adsTime": 270,
+    "moveSpeed": 5.0,
+    "metaNotes": "474ms 4-shot TTK at close range in WZ — faster than most ARs. Stays competitive out to 55m. Versatile WZ weapon bridging SMG and AR roles. Useful for players who want one weapon to cover 0–55m.",
+    "suggestedUse": "Hybrid close/mid-range secondary. Versatile in both indoor and outdoor fights."
+  }
+]
